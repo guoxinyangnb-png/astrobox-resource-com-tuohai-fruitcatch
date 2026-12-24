@@ -1,0 +1,68 @@
+{
+  "item": {
+    "id": "com.tuohai.fruitcatch",
+    "restype": "quick_app",
+    "name": "MC接接乐",
+    "description": "Minecraft 像素风接物小游戏：三格点击接住原版食物，包含经典/禅/街机/100 关关卡、每日任务、金币商城与仓库；支持小米手表 S5、小米手环 10 Pro、Redmi Watch 6，离线单机",
+    "preview": [
+      "media/11835.webp",
+      "media/11836.webp",
+      "media/11838.webp",
+      "media/11839.webp",
+      "media/11837.webp"
+    ],
+    "icon": "media/11818.png",
+    "cover": "media/11841.jpg",
+    "author": [
+      {
+        "name": "guoxinyang",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电购买链接（限时1.2）",
+      "url": "https://afdian.com/item/25f618e8ff9011f19abe52540083324c",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.11.0",
+      "file_name": "downloads/红米版.rpk",
+      "versionCode": 15
+    },
+    "xmrw5xring": {
+      "version": "1.11.0",
+      "file_name": "downloads/红米版.rpk",
+      "versionCode": 15
+    },
+    "xmrw6": {
+      "version": "1.11.0",
+      "file_name": "downloads/红米版.rpk",
+      "versionCode": 15
+    },
+    "xmb10p": {
+      "version": "1.11.0",
+      "file_name": "downloads/10pro.rpk",
+      "versionCode": 15
+    },
+    "xmb9p": {
+      "version": "1.11.0",
+      "file_name": "downloads/10pro.rpk",
+      "versionCode": 15
+    },
+    "xmws5": {
+      "version": "1.11.0",
+      "file_name": "downloads/s5 版.rpk",
+      "versionCode": 15
+    },
+    "xmws4": {
+      "version": "1.11.0",
+      "file_name": "downloads/s5 版.rpk",
+      "versionCode": 15
+    }
+  },
+  "ext": {}
+}
