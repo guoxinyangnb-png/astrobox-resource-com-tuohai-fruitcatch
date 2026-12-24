@@ -29,39 +29,39 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.11.0",
-      "file_name": "downloads/红米版.rpk",
-      "versionCode": 15
+      "version": "1.12.3",
+      "file_name": "downloads/红米.rpk",
+      "versionCode": 19
     },
     "xmrw5xring": {
-      "version": "1.11.0",
-      "file_name": "downloads/红米版.rpk",
-      "versionCode": 15
+      "version": "1.12.3",
+      "file_name": "downloads/红米.rpk",
+      "versionCode": 19
     },
     "xmrw6": {
-      "version": "1.11.0",
-      "file_name": "downloads/红米版.rpk",
-      "versionCode": 15
+      "version": "1.12.3",
+      "file_name": "downloads/红米.rpk",
+      "versionCode": 19
     },
     "xmb10p": {
-      "version": "1.11.0",
-      "file_name": "downloads/10pro.rpk",
-      "versionCode": 15
+      "version": "1.12.3",
+      "file_name": "downloads/10.rpk",
+      "versionCode": 19
     },
     "xmb9p": {
-      "version": "1.11.0",
-      "file_name": "downloads/10pro.rpk",
-      "versionCode": 15
-    },
-    "xmws5": {
-      "version": "1.11.0",
-      "file_name": "downloads/s5 版.rpk",
-      "versionCode": 15
+      "version": "1.12.3",
+      "file_name": "downloads/10.rpk",
+      "versionCode": 19
     },
     "xmws4": {
-      "version": "1.11.0",
-      "file_name": "downloads/s5 版.rpk",
-      "versionCode": 15
+      "version": "1.12.3",
+      "file_name": "downloads/小米.rpk",
+      "versionCode": 19
+    },
+    "xmws5": {
+      "version": "1.12.3",
+      "file_name": "downloads/小米.rpk",
+      "versionCode": 19
     }
   },
   "ext": {}
