@@ -25,14 +25,23 @@
       "title": "爱发电购买链接（限时1.2）",
       "url": "https://afdian.com/item/25f618e8ff9011f19abe52540083324c",
       "icon": "download"
+    },
+    {
+      "title": "QQ群1121454849",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=f8j%2FeUZ2zGS%2BK9Kdp%2BCVdl5MrD9kjZiMK87Vz3zijHz73vRLtNNPckckOeOfEsty&busi_data=eyJncm91cENvZGUiOiIxMTIxNDU0ODQ5IiwidG9rZW4iOiJCSXlWTExsckZ1ZEpSU1c1UURDSW9TZEpzZG96dmdtQlRsV1JqMjM3WWdyZnhOQllLYkxod3VEdWhNN0dXUWNGIiwidWluIjoiMjk0MzcwMTU4OSJ9&data=4-LiRBWwahF6r2zA2yHQ3Akc3mmtwLpA89LuFEfi6u1DG2DxDW_Xu4WiMVlG_f43sRbVQcoKuij3_-w1-Q2QGw&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.13.1",
+      "version": "1.14.0",
       "file_name": "downloads/红米.rpk",
-      "versionCode": 21,
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
@@ -40,10 +49,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.13.1",
+      "version": "1.14.0",
       "file_name": "downloads/红米.rpk",
-      "versionCode": 21,
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
@@ -51,10 +64,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.13.1",
+      "version": "1.14.0",
       "file_name": "downloads/红米.rpk",
-      "versionCode": 21,
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
@@ -62,10 +79,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.13.1",
-      "file_name": "downloads/手环.rpk",
-      "versionCode": 21,
+      "version": "1.14.0",
+      "file_name": "downloads/小米.rpk",
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
@@ -73,10 +94,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.13.1",
-      "file_name": "downloads/手环.rpk",
-      "versionCode": 21,
+      "version": "1.14.0",
+      "file_name": "downloads/小米.rpk",
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
@@ -84,10 +109,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.13.1",
+      "version": "1.14.0",
       "file_name": "downloads/s5.rpk",
-      "versionCode": 21,
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
@@ -95,10 +124,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.13.1",
+      "version": "1.14.0",
       "file_name": "downloads/s5.rpk",
-      "versionCode": 21,
+      "versionCode": 22,
       "updatelogs": [
+        {
+          "version": "1.14.0",
+          "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
+        },
         {
           "version": "1.13.1",
           "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
