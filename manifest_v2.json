@@ -29,39 +29,81 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.12.3",
+      "version": "1.13.1",
       "file_name": "downloads/红米.rpk",
-      "versionCode": 19
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.12.3",
+      "version": "1.13.1",
       "file_name": "downloads/红米.rpk",
-      "versionCode": 19
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.12.3",
+      "version": "1.13.1",
       "file_name": "downloads/红米.rpk",
-      "versionCode": 19
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.12.3",
-      "file_name": "downloads/10.rpk",
-      "versionCode": 19
+      "version": "1.13.1",
+      "file_name": "downloads/手环.rpk",
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.12.3",
-      "file_name": "downloads/10.rpk",
-      "versionCode": 19
+      "version": "1.13.1",
+      "file_name": "downloads/手环.rpk",
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     },
     "xmws4": {
-      "version": "1.12.3",
-      "file_name": "downloads/小米.rpk",
-      "versionCode": 19
+      "version": "1.13.1",
+      "file_name": "downloads/s5.rpk",
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     },
     "xmws5": {
-      "version": "1.12.3",
-      "file_name": "downloads/小米.rpk",
-      "versionCode": 19
+      "version": "1.13.1",
+      "file_name": "downloads/s5.rpk",
+      "versionCode": 21,
+      "updatelogs": [
+        {
+          "version": "1.13.1",
+          "content": "v1.13.1：修复字体消失问题；食物只要碰到同一轨道的箱子就算接住，完全掉出箱底前仍可接住；商城、仓库移除动画与特效，背包按钮已放大。"
+        }
+      ]
     }
   },
   "ext": {}
