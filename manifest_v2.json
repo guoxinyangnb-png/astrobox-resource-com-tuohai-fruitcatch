@@ -34,10 +34,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.14.0",
-      "file_name": "downloads/红米.rpk",
-      "versionCode": 22,
+      "version": "1.16.0",
+      "file_name": "downloads/rw6.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
@@ -49,10 +53,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.14.0",
-      "file_name": "downloads/红米.rpk",
-      "versionCode": 22,
+      "version": "1.16.0",
+      "file_name": "downloads/rw6.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
@@ -64,10 +72,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.14.0",
-      "file_name": "downloads/红米.rpk",
-      "versionCode": 22,
+      "version": "1.16.0",
+      "file_name": "downloads/rw6.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
@@ -79,10 +91,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.14.0",
-      "file_name": "downloads/小米.rpk",
-      "versionCode": 22,
+      "version": "1.16.0",
+      "file_name": "downloads/10p.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
@@ -94,10 +110,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.14.0",
-      "file_name": "downloads/小米.rpk",
-      "versionCode": 22,
+      "version": "1.16.0",
+      "file_name": "downloads/10p.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
@@ -109,10 +129,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.14.0",
+      "version": "1.16.0",
       "file_name": "downloads/s5.rpk",
-      "versionCode": 22,
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
@@ -124,10 +148,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.14.0",
+      "version": "1.16.0",
       "file_name": "downloads/s5.rpk",
-      "versionCode": 22,
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "食物降落路线改为全随机：每次独立随机抽取左/中/右三格；若该格正被占用，再用第二次随机抽格；两次都占用才跳过。不再按空闲格顺序或唯一空格强制落点"
+        },
         {
           "version": "1.14.0",
           "content": "v1.14.0：新增每日词条、连击宝箱、关卡三星、食物图鉴和每日挑战；修复食物在 100 分后出现顺序固定、不随机的问题。"
